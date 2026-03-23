@@ -1,0 +1,15 @@
+[
+  {"role": "Data Scientist", "level": "easy", "question": "What is overfitting?"},
+  {"role": "Data Scientist", "level": "easy", "question": "What is underfitting?"},
+  {"role": "Data Scientist", "level": "medium", "question": "Explain bias-variance tradeoff."},
+  {"role": "Data Scientist", "level": "medium", "question": "What is cross-validation?"},
+  {"role": "Data Scientist", "level": "hard", "question": "Explain regularization techniques."},
+
+  {"role": "ML Engineer", "level": "easy", "question": "What is machine learning?"},
+  {"role": "ML Engineer", "level": "medium", "question": "Difference between supervised and unsupervised learning?"},
+  {"role": "ML Engineer", "level": "hard", "question": "Explain model deployment challenges."},
+
+  {"role": "Data Analyst", "level": "easy", "question": "What is data cleaning?"},
+  {"role": "Data Analyst", "level": "medium", "question": "What is SQL JOIN?"},
+  {"role": "Data Analyst", "level": "hard", "question": "Explain A/B testing."}
+]
